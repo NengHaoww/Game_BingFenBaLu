@@ -1,0 +1,26 @@
+# GitHub linguist：语言统计只统计自己写的代码
+# 第三方资源 / 文档不参与语言识别
+*.rtf linguist-vendored
+*.pdf linguist-vendored
+*.fbx linguist-vendored
+*.FBX linguist-vendored
+*.png linguist-vendored
+*.jpg linguist-vendored
+*.tga linguist-vendored
+*.wav linguist-vendored
+*.mp3 linguist-vendored
+*.ttf linguist-vendored
+*.TTF linguist-vendored
+*.otf linguist-vendored
+Assets/**/*.md linguist-documentation
+Docs/** linguist-documentation
+
+# Unity 序列化资产：属于数据，不作为代码语言统计
+*.unity linguist-generated
+*.prefab linguist-generated
+*.asset linguist-generated
+*.mat linguist-generated
+*.anim linguist-generated
+*.controller linguist-generated
+*.overrideController linguist-generated
+*.meta linguist-generated
