@@ -4522,7 +4522,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemyName: 0
   alterVelocity: {x: 0, y: 0, z: 0}
-  hpLimit: 20
+  hpLimit: 18
   hpDisplay: 0
   isDetectPlayer: 0
   isAttackOK: 0

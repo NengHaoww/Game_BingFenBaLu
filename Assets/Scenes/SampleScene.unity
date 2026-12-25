@@ -1855,8 +1855,8 @@ MonoBehaviour:
   prefabList:
   - {fileID: 1421036914569721443, guid: 1dd3d963234d1db4bbe651b5555d7d95, type: 3}
   - {fileID: 3148383787409146729, guid: 570e4a07f69ca454db6e4de142507a20, type: 3}
-  spawnCount: 30
-  spawnRadius: 50
+  spawnCount: 20
+  spawnRadius: 30
   maxAttemptsPerSpawn: 30
   randomRotation: 0
   spawnOnStart: 1
@@ -2393,12 +2393,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spawnCenterObject: {fileID: 1972020210}
-  spawnAreaSize: {x: 70, y: 2, z: 50}
+  spawnAreaSize: {x: 50, y: 2, z: 10}
   spawnHeight: 0
-  navMeshSampleRadius: 15
-  maxEnemyCount: 30
-  spawnInterval: 2
-  initialSpawnDelay: 1
+  navMeshSampleRadius: 10
+  maxEnemyCount: 7
+  spawnInterval: 20
+  initialSpawnDelay: 10
   enemyPool: {fileID: 1394824584}
   spawnableEnemies: 
   enemyConfigs: []
